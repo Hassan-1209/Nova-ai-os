@@ -1,11 +1,32 @@
-<div align="center">
+# 🚀 Nova AI OS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Nova AI OS is a futuristic AI-powered operating system interface designed for productivity, intelligent search, and seamless workflow management.
 
-  <h1>Built with AI Studio</h2>
+## ✨ Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- 🤖 AI Assistant (Gemini, Claude, DeepSeek support)
+- 🌐 Smart Browser
+- 📝 Notes & Documents
+- 📁 File Management
+- ✅ Task & Project Manager
+- 🎤 Voice Commands
+- 📱 Fully Responsive (Mobile, Tablet & Desktop)
+- 🌙 Dark & Light Mode
+- ⚡ Modern Cyberpunk UI
+- 🔒 Secure & Fast
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🛠️ Tech Stack
 
-</div>
+- Flutter
+- Dart
+- Gemini AI API
+- Material 3
+- Responsive Design
+
+## 🎯 Vision
+
+Nova AI OS aims to combine AI, productivity, browsing, and workspace management into one modern operating system experience.
+
+## 📄 License
+
+Copyright © 2026 Nova AI OS. All rights reserved.
